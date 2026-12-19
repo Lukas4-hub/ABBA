@@ -27,7 +27,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 font-mono text-xs font-medium uppercase tracking-[0.2em] text-sand-300"
           >
-            Arquitectura · BIM · Montevideo, Uruguay
+            AB_Arquitectos · Montevideo, Uruguay
           </motion.span>
 
           <motion.h1
@@ -36,7 +36,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-balance font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
           >
-            Arquitectura, coordinación y tecnología para construir mejor
+            Proyecto, direccion y gestion de obra, coordinación BIM y digitalizacion de activos.
           </motion.h1>
 
           <motion.p
@@ -85,9 +85,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative"
         >
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
+          <div className="relative aspect-[1/1] w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
             <Image
-              src="/images/projects/cabanas-portezuelo/02-exterior-1.jpg"
+              src="/images/projects/vivienda-la-paloma/cover.png"
               alt="Modelo BIM de un edificio de usos mixtos, coordinación de arquitectura, estructura e instalaciones"
               fill
               priority
@@ -97,17 +97,7 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-t from-petrol-950/70 via-transparent to-transparent" />
           </div>
 
-          <div className="absolute -bottom-6 -left-6 hidden w-56 rounded-xl border border-graphite-200 bg-white p-5 shadow-xl sm:block">
-            <p className="font-mono text-[11px] uppercase tracking-wide text-graphite-400">
-              Nivel de desarrollo
-            </p>
-            <p className="mt-1 font-display text-2xl font-semibold text-petrol-700">
-              LOD 350
-            </p>
-            <p className="mt-1 text-xs text-graphite-500">
-              Modelo coordinado y federado
-            </p>
-          </div>
+  
         </motion.div>
       </Container>
     </section>

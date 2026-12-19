@@ -7,7 +7,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
 import Reveal from "@/components/ui/Reveal";
 
 const stats = [
-  { value: "20+", label: "Servicios especializados" },
+
   { value: "ISO 19650", label: "Estándares internacionales" },
   { value: "LOD 100–500", label: "Niveles de desarrollo" },
 ];
@@ -57,12 +57,15 @@ export default function About() {
             className="relative"
           >
             <div className="blueprint-grid-dark absolute -inset-4 -z-10 rounded-2xl" aria-hidden="true" />
-            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-graphite-200">
+            <div className="relative aspect-[1/1] overflow-hidden rounded-2xl border border-graphite-200">
               <Image
-                src="/images/projects/edificio-usos-mixtos/03-sanitaria.jpg"
+                src="/images/projects/udai-tacuarembo/02-san-1.jpg"
                 alt="Modelo BIM de instalaciones sanitarias coordinado con arquitectura y estructura"
                 fill
-                sizes="(max-width: 1024px) 90vw, 45vw"
+                quality={95}
+                // La imagen es apaisada (2:1) y se recorta a cuadrado: se pide
+                // un ancho grande para que la parte visible conserve nitidez.
+                sizes="(max-width: 1024px) 200vw, 1400px"
                 className="object-cover"
               />
             </div>

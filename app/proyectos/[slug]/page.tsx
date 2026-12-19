@@ -66,6 +66,11 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                     Obra construida
                   </span>
                 )}
+                {project.built === false && (
+                  <span className="inline-block rounded-full bg-copper-500 px-3 py-1 text-xs font-medium text-white">
+                    En proceso
+                  </span>
+                )}
               </div>
 
               <h1 className="mt-4 font-display text-3xl font-semibold text-graphite-900 md:text-4xl">

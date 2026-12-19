@@ -24,13 +24,13 @@ export const projects: Project[] = [
     slug: "vivienda-los-titanes",
     name: "Vivienda Los Titanes",
     category: "Residencial",
-    location: "Uruguay",
-    scope: "Diseño y modelado BIM de vivienda de dos niveles",
+    location: "Los Titantes, Canelones",
+    scope: "Diseño y modelado BIM ",
     disciplines: ["Arquitectura", "Estructuras"],
     services: ["Diseño arquitectónico", "Modelado de arquitectura", "Modelado de estructuras"],
     description:
-      "Vivienda de dos niveles con galería perimetral en planta baja, balcón en planta alta y revestimiento en madera, desarrollada en BIM desde el anteproyecto hasta la obra terminada. En planta baja integra estar, comedor, cocina y un sector de parrillero exterior, respetando el arbolado existente del terreno.",
-    image: "/images/projects/vivienda-los-titanes/07-fachada-foto1.jpg",
+      "Vivienda costera de dos niveles con galería perimetral en planta baja, balcón en planta alta y revestimiento en madera, desarrollada en BIM desde el anteproyecto hasta la obra terminada. En planta baja integra estar, comedor, cocina y un sector de parrillero exterior, respetando el entorno existente.",
+    image: "/images/projects/vivienda-los-titanes/02-fachada.png",
     imageAlt: "Fotografía de la vivienda Los Titanes ya construida, fachada de madera con balcón",
     built: true,
     gallery: [
@@ -64,6 +64,10 @@ export const projects: Project[] = [
       },
       {
         src: "/images/projects/vivienda-los-titanes/02-fachada.png",
+        alt: "Render de estudio de la fachada de la vivienda",
+      },
+      {
+        src: "/images/projects/vivienda-los-titanes/fachada-sureste.png",
         alt: "Render de estudio de la fachada de la vivienda",
       },
     ],
@@ -172,7 +176,7 @@ export const projects: Project[] = [
     slug: "liceo-pdu",
     name: "Liceo PDU",
     category: "Educación",
-    location: "Uruguay",
+    location: "Paysandu, Uruguay",
     scope: "Modelado BIM multidisciplinario de centro educativo",
     disciplines: ["Arquitectura", "Estructuras", "MEP"],
     services: [
@@ -211,10 +215,10 @@ export const projects: Project[] = [
   {
     slug: "udai-tacuarembo",
     name: "UDAI Tacuarembó",
-    category: "Salud",
+    category: "Corporativo",
     location: "Tacuarembó, Uruguay",
-    scope: "Coordinación de instalaciones sanitarias y contra incendio",
-    disciplines: ["MEP"],
+    scope: "Modelado BIM multidisciplinario de programa corporativo",
+    disciplines: ["Arquitectura", "Estructuras", "MEP"],
     services: ["Modelado MEP", "Coordinación BIM", "Clash Detection"],
     description:
       "Modelo de instalaciones sanitarias, agua caliente, incendio y pluviales de un centro de salud, coordinado con arquitectura para reducir interferencias antes de la ejecución en obra.",
@@ -267,13 +271,14 @@ export const projects: Project[] = [
     name: "Casa Maldonado",
     category: "Residencial",
     location: "Maldonado, Uruguay",
-    scope: "Modelado BIM y documentación ejecutiva de vivienda unifamiliar",
+    scope: "Diseño modelado BIM y documentación ejecutiva de vivienda unifamiliar",
     disciplines: ["Arquitectura", "Estructuras"],
     services: ["Diseño arquitectónico", "Modelado de arquitectura", "Modelado de estructuras"],
     description:
       "Vivienda de un nivel de aproximadamente 98 m², desarrollada en BIM desde el anteproyecto hasta el detalle constructivo. El modelo integra arquitectura y estructura, con documentación ejecutiva de terminaciones de baños y cocina.",
-    image: "/images/projects/casa-maldonado/cover.jpg",
+    image: "/images/projects/casa-maldonado/casa maldonado exterior costado.png",
     imageAlt: "Modelo BIM axonométrico de Casa Maldonado, vivienda de un nivel con patio interno",
+    built:false,
     gallery: [
       {
         src: "/images/projects/casa-maldonado/cover.jpg",
@@ -295,20 +300,29 @@ export const projects: Project[] = [
         src: "/images/projects/casa-maldonado/05-detalle-bano-planta.jpg",
         alt: "Detalle constructivo en planta de los baños",
       },
+      {
+        src: "/images/projects/casa-maldonado/casa maldonado exterior costado.png",
+        alt: "Render casa costado",
+      },
+      {
+        src: "/images/projects/casa-maldonado/casa maldonado exterior frente.png",
+        alt: "Render casa frente",
+      },
     ],
   },
   {
     slug: "vivienda-mariana",
-    name: "Vivienda Mariana",
+    name: "Vivienda Sayago",
     category: "Remodelación",
-    location: "Uruguay",
+    location: "Montevideo, Uruguay",
     scope: "Ampliación y remodelación de cocina-estar",
     disciplines: ["Arquitectura"],
     services: ["Diseño arquitectónico", "Modelado de arquitectura"],
     description:
-      "Ampliación de una vivienda existente que integra cocina, comedor y estar en un espacio continuo resuelto con un pilar metálico visto, preservando las aberturas y el baño existentes.",
+      "Ampliación de una vivienda existente que integra cocina, comedor y estar en un espacio continuo.",
     image: "/images/projects/vivienda-mariana/cover.png",
     imageAlt: "Render exterior de la ampliación de Vivienda Mariana",
+    built:true,
     gallery: [
       {
         src: "/images/projects/vivienda-mariana/cover.png",
@@ -321,6 +335,22 @@ export const projects: Project[] = [
       {
         src: "/images/projects/vivienda-mariana/02-cocina.png",
         alt: "Render de la cocina integrada al estar-comedor",
+      },
+      {
+        src: "/images/projects/vivienda-mariana/08-foto-fachada.jpg",
+        alt: "Fotografía del frente de la vivienda terminada, con acceso y cerramiento corredizo",
+      },
+      {
+        src: "/images/projects/vivienda-mariana/09-foto-cocina.jpg",
+        alt: "Fotografía de la cocina terminada, con muebles de madera y alacenas blancas",
+      },
+      {
+        src: "/images/projects/vivienda-mariana/10-foto-cocina-estar.jpg",
+        alt: "Fotografía de la cocina integrada al estar-comedor ya construido",
+      },
+      {
+        src: "/images/projects/vivienda-mariana/11-foto-pilar.jpg",
+        alt: "Fotografía de la cocina con el pilar y la viga metálica vistos",
       },
       {
         src: "/images/projects/vivienda-mariana/06-planta.jpg",
@@ -377,13 +407,39 @@ export const projects: Project[] = [
         src: "/images/projects/cabanas-portezuelo/06-interior-sala.jpg",
         alt: "Render del living de una de las cabañas",
       },
-      {
-        src: "/images/projects/cabanas-portezuelo/07-interior-cocina.jpg",
-        alt: "Render de la cocina de una de las cabañas",
-      },
+
       {
         src: "/images/projects/cabanas-portezuelo/08-interior-dormitorio.jpg",
         alt: "Render del dormitorio de una de las cabañas",
+      },
+    ],
+  },
+  {
+    // EDITAR: nombre, ubicación y descripción son provisorios.
+    slug: "vivienda-atardecer",
+    name: "Vivienda Atardecer",
+    category: "Residencial",
+    location: "Paysandu, Uruguay",
+    scope: "Diseño de vivienda unifamiliar de una planta",
+    disciplines: ["Arquitectura"],
+    services: ["Diseño arquitectónico", "Renders", "Desarrollo de proyectos"],
+    description:
+      "Vivienda unifamiliar de una planta con cubierta plana y gran alero, living-comedor y cocina integrados con aberturas corredizas hacia el deck, y parrillero exterior. Los espacios interiores buscan luz natural y continuidad con el jardín.",
+    image: "/images/projects/vivienda-atardecer/cover.webp",
+    imageAlt: "Render exterior de una vivienda de una planta con deck de madera y parrillero al atardecer",
+    built: false,
+    gallery: [
+      {
+        src: "/images/projects/vivienda-atardecer/cover.webp",
+        alt: "Render exterior de la vivienda con deck, aberturas corredizas y parrillero al atardecer",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/02-interior-cocina.webp",
+        alt: "Render interior de la cocina con isla de mármol y muebles de madera",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/03-interior-estar.webp",
+        alt: "Render interior del estar con hogar a leña y vista al jardín",
       },
     ],
   },

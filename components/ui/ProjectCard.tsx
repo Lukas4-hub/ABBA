@@ -38,6 +38,11 @@ export default function ProjectCard({
             Obra construida
           </span>
         )}
+        {project.built === false && (
+          <span className="absolute right-4 top-4 rounded-full bg-copper-500/90 px-3 py-1 text-[11px] font-medium text-white backdrop-blur">
+            En proceso
+          </span>
+        )}
       </div>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="font-display text-lg font-semibold text-graphite-900">
