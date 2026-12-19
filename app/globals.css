@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#faf9f7] text-graphite-800 antialiased;
+}
+
+::selection {
+  @apply bg-copper-500/30 text-petrol-900;
+}
+
+*:focus-visible {
+  outline-offset: 3px;
+}
+
+/* Grilla tipo plano arquitectónico, usada como fondo decorativo */
+.blueprint-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.blueprint-grid-dark {
+  background-image: linear-gradient(rgba(10, 20, 24, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 20, 24, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
