@@ -11,7 +11,7 @@ export const siteConfig = {
   email: "alejandrobeltrame@gmail.com", // EDITAR: correo real
   phone: "+598 98 276 781", // EDITAR: teléfono real
   whatsapp: "+598 98 276 781", // EDITAR: WhatsApp real
-  whatsappLink: "https://wa.me/59899000000", // EDITAR: link de WhatsApp real (sin espacios ni símbolos)
+  whatsappLink: "https://wa.me/59898276781", // EDITAR: link de WhatsApp real (sin espacios ni símbolos)
   linkedin: "https://www.linkedin.com/company/alejandrobeltrame-arquitecto-bim-management/", // EDITAR: LinkedIn real
 };
 

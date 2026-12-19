@@ -36,7 +36,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-balance font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
           >
-            Proyecto, direccion y gestion de obra, coordinación BIM y digitalizacion de activos.
+           Proyecto, dirección y gestión de obra, coordinación BIM y digitalización de activos.
           </motion.h1>
 
           <motion.p

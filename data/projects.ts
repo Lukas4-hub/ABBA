@@ -24,7 +24,7 @@ export const projects: Project[] = [
     slug: "vivienda-los-titanes",
     name: "Vivienda Los Titanes",
     category: "Residencial",
-    location: "Los Titantes, Canelones",
+    location: "Los Titanes, Canelones",
     scope: "Diseño y modelado BIM ",
     disciplines: ["Arquitectura", "Estructuras"],
     services: ["Diseño arquitectónico", "Modelado de arquitectura", "Modelado de estructuras"],
