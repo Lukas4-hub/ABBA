@@ -149,6 +149,7 @@ export const projects: Project[] = [
       "Vivienda de madera elevada sobre pilotes, integrada al monte nativo de la costa de Rocha. Una galería perimetral conecta los ambientes interiores con el paisaje, con un volumen que se pliega para diferenciar el sector social del privado.",
     image: "/images/projects/vivienda-la-paloma/cover.png",
     imageAlt: "Render exterior de la vivienda La Paloma, casa de madera sobre pilotes entre pinos",
+    built:false,
     gallery: [
       {
         src: "/images/projects/vivienda-la-paloma/cover.png",

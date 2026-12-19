@@ -71,10 +71,9 @@ export default function About() {
             </div>
             <div className="absolute -right-6 -top-6 hidden rotate-3 rounded-xl border border-graphite-200 bg-white px-5 py-4 shadow-xl sm:block">
               <p className="font-mono text-[11px] uppercase tracking-wide text-graphite-400">
-                Clash Detection
+                Modelado MEP
               </p>
               <p className="mt-1 font-display text-xl font-semibold text-copper-500">
-                Antes de llegar a obra
               </p>
             </div>
           </motion.div>
