@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Building2, Boxes, ScanLine, Calculator, Lightbulb } from "lucide-react";
+import { Building2, Boxes, ScanLine, Calculator, Lightbulb, SearchCheck } from "lucide-react";
 
 export interface Service {
   name: string;
@@ -164,6 +164,26 @@ export const serviceCategories: ServiceCategory[] = [
         name: "Estandarización de procesos",
         description:
           "Definición de protocolos y estándares internos para sostener la calidad en el tiempo.",
+      },
+    ],
+  },
+  {
+    slug: "patologias-edilicias",
+    code: "06",
+    title: "Patologías edilicias",
+    intro:
+      "Evaluamos el estado de edificios existentes para identificar el origen de sus problemas y definir cómo intervenirlos.",
+    icon: SearchCheck,
+    services: [
+      {
+        name: "Diagnóstico de patologías edilicias",
+        description:
+          "Relevamiento en sitio e identificación de las causas de humedades, fisuras, filtraciones y otros daños.",
+      },
+      {
+        name: "Informes técnicos de patologías",
+        description:
+          "Informe fundamentado con el relevamiento, las causas detectadas y la propuesta de intervención recomendada.",
       },
     ],
   },
