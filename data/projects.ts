@@ -204,7 +204,7 @@ export const projects: Project[] = [
         alt: "Modelo BIM de la estructura de hormigón armado del liceo",
       },
       {
-        src: "/images/projects/liceo-pdu/04-mep.jpg",
+        src: "/images/projects/liceo-pdu/04-mep.jpeg",
         alt: "Modelo BIM de instalaciones del liceo",
       },
       {
