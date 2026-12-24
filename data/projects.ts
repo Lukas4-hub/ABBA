@@ -342,7 +342,7 @@ export const projects: Project[] = [
         alt: "Fotografía del frente de la vivienda terminada, con acceso y cerramiento corredizo",
       },
       {
-        src: "/images/projects/vivienda-mariana/09-foto-cocina.jpg",
+        src: "/images/projects/vivienda-mariana/vivienda-sayago.jpeg",
         alt: "Fotografía de la cocina terminada, con muebles de madera y alacenas blancas",
       },
       {
