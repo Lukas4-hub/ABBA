@@ -383,6 +383,7 @@ export const projects: Project[] = [
       "Conjunto de cabañas de madera integradas al bosque nativo de Portezuelo, pensadas para uso turístico a partir de un módulo repetible con galería exterior y cubierta a dos aguas.",
     image: "/images/projects/cabanas-portezuelo/cover.jpg",
     imageAlt: "Vista aérea del conjunto de cabañas Portezuelo entre el bosque nativo",
+    built:false,
     gallery: [
       {
         src: "/images/projects/cabanas-portezuelo/cover.jpg",

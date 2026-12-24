@@ -3,7 +3,18 @@
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import ProjectCard from "@/components/ui/ProjectCard";
-import { projects } from "@/data/projects";
+import { projects, type Project } from "@/data/projects";
+
+// Orden de la grilla: obras construidas, en proceso y, por último, modelos BIM
+// (los que no tienen el campo `built`). Dentro de cada grupo se respeta el
+// orden de data/projects.ts.
+function groupOrder(project: Project) {
+  if (project.built === true) return 0;
+  if (project.built === false) return 1;
+  return 2;
+}
+
+const sortedProjects = [...projects].sort((a, b) => groupOrder(a) - groupOrder(b));
 
 export default function Projects() {
   return (
@@ -16,7 +27,7 @@ export default function Projects() {
         />
 
         <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {projects.map((project, index) => (
+          {sortedProjects.map((project, index) => (
             <ProjectCard key={project.slug} project={project} index={index} />
           ))}
         </div>
