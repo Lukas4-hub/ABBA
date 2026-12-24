@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
@@ -31,6 +31,19 @@ export default function Header() {
       document.body.style.overflow = "";
     };
   }, [menuOpen]);
+
+  // En el celular no se depende del salto nativo al ancla: con el menú abierto el
+  // scroll de la página está bloqueado y algunos navegadores ignoran el salto.
+  // Se cierra el menú, se libera el scroll y recién ahí se desplaza a la sección.
+  function handleMobileNav(event: MouseEvent<HTMLAnchorElement>, href: string) {
+    setMenuOpen(false);
+    const section = document.getElementById(href.split("#")[1]);
+    if (!isHome || !section) return; // fuera de la home, navegación normal
+    event.preventDefault();
+    document.body.style.overflow = "";
+    window.history.pushState(null, "", href);
+    requestAnimationFrame(() => section.scrollIntoView({ behavior: "smooth" }));
+  }
 
   return (
     <header
@@ -83,7 +96,7 @@ export default function Header() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="overflow-hidden bg-white shadow-lg lg:hidden"
+            className="max-h-[calc(100vh-5rem)] overflow-y-auto overscroll-contain bg-white shadow-lg lg:hidden"
             aria-label="Navegación móvil"
           >
             <div className="flex flex-col gap-1 px-6 pb-6 pt-2">
@@ -91,20 +104,20 @@ export default function Header() {
                 <a
                   key={link.href}
                   href={link.href}
-                  onClick={() => setMenuOpen(false)}
+                  onClick={(event) => handleMobileNav(event, link.href)}
                   className="rounded-lg px-3 py-3 text-base font-medium text-graphite-800 transition-colors hover:bg-graphite-50 hover:text-petrol-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-400"
                 >
                   {link.label}
                 </a>
               ))}
               <div className="mt-3">
-                <Button
+                <a
                   href="/#contacto"
-                  variant="primary"
-                  className="w-full"
+                  onClick={(event) => handleMobileNav(event, "/#contacto")}
+                  className="flex w-full items-center justify-center rounded-full bg-copper-500 px-6 py-3.5 text-sm font-semibold tracking-wide text-white transition-colors hover:bg-copper-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-400 focus-visible:ring-offset-2"
                 >
                   Solicitar una consulta
-                </Button>
+                </a>
               </div>
             </div>
           </motion.nav>
