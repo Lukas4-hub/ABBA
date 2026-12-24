@@ -443,6 +443,78 @@ export const projects: Project[] = [
         src: "/images/projects/vivienda-atardecer/03-interior-estar.webp",
         alt: "Render interior del estar con hogar a leña y vista al jardín",
       },
+      {
+        src: "/images/projects/vivienda-atardecer/04-planta-general.jpg",
+        alt: "Planta general del predio con vivienda, deck, garage y retiros",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/05-planta.jpg",
+        alt: "Planta acotada de la vivienda con tres dormitorios, estar-comedor, cocina y deck",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/06-corte-longitudinal.jpg",
+        alt: "Corte longitudinal por dormitorio, baño, cocina y estar",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/07-corte-transversal.jpg",
+        alt: "Corte transversal por la cocina y el parrillero",
+      },
+      {
+        src: "/images/projects/vivienda-atardecer/08-axonometria.jpg",
+        alt: "Axonometría del modelo BIM de la vivienda y su predio",
+      },
+    ],
+  },
+  {
+    slug: "viviendas-contenedores",
+    name: "Viviendas en Contenedores",
+    category: "Modular",
+    location: "Uruguay",
+    scope: "Diseño y modelado BIM de viviendas en contenedores marítimos",
+    disciplines: ["Arquitectura"],
+    services: ["Diseño arquitectónico", "Modelado de arquitectura"],
+    description:
+      "Propuestas de vivienda a partir de contenedores marítimos de 20 y 40 pies. Cada módulo integra dormitorio, cocina y baño en un espacio compacto, con deck exterior, adaptable a entornos de playa o campo.",
+    image: "/images/projects/contenedores/08-render-20-playa.jpg",
+    imageAlt: "Render del contenedor de 20 pies con deck en la playa",
+    built:false,
+    gallery: [
+      {
+        src: "/images/projects/contenedores/cover.jpg",
+        alt: "Axonometría BIM de la vivienda en contenedor de 40 pies",
+      },
+      {
+        src: "/images/projects/contenedores/02-planta-40.jpg",
+        alt: "Planta de la vivienda en contenedor de 40 pies",
+      },
+      {
+        src: "/images/projects/contenedores/03-planta-20.jpg",
+        alt: "Planta de la vivienda en contenedor de 20 pies con deck",
+      },
+      {
+        src: "/images/projects/contenedores/04-axo-20.jpg",
+        alt: "Axonometría del contenedor de 20 pies con deck y pérgola",
+      },
+      {
+        src: "/images/projects/contenedores/05-axo-20-interior.jpg",
+        alt: "Axonometría seccionada del contenedor de 20 pies mostrando el interior",
+      },
+      {
+        src: "/images/projects/contenedores/06-render-bano.jpg",
+        alt: "Render en corte del baño y la kitchenette del contenedor",
+      },
+      {
+        src: "/images/projects/contenedores/07-render-40-playa.jpg",
+        alt: "Render aéreo en corte del contenedor de 40 pies en entorno de playa",
+      },
+      {
+        src: "/images/projects/contenedores/08-render-20-playa.jpg",
+        alt: "Render del contenedor de 20 pies con deck en la playa",
+      },
+      {
+        src: "/images/projects/contenedores/09-render-20-rojo.jpg",
+        alt: "Render del contenedor de 20 pies color rojo con pérgola y deck en un parque",
+      },
     ],
   },
 ];
