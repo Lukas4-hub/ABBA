@@ -414,6 +414,14 @@ export const projects: Project[] = [
         src: "/images/projects/cabanas-portezuelo/08-interior-dormitorio.jpg",
         alt: "Render del dormitorio de una de las cabañas",
       },
+      {
+        src: "/images/projects/cabanas-portezuelo/09-plantas-fachadas.jpg",
+        alt: "Lámina con planta baja, planta de techos y las cuatro fachadas de la cabaña",
+      },
+      {
+        src: "/images/projects/cabanas-portezuelo/10-cortes.jpg",
+        alt: "Lámina con los cuatro cortes de la cabaña",
+      },
     ],
   },
   {
