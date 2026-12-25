@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
         <div className="prose mt-8 flex flex-col gap-5 text-graphite-700">
           <p>
             En {siteConfig.name} valoramos tu privacidad. Los datos
-            proporcionados a través del formulario de contacto ({" "}
+            que nos envíes por correo, teléfono o WhatsApp ({" "}
             {siteConfig.email}) se utilizan exclusivamente para responder a tu
             consulta y no son compartidos con terceros sin tu consentimiento.
           </p>
