@@ -406,12 +406,12 @@ export const projects: Project[] = [
         alt: "Vista exterior adicional del conjunto de cabañas",
       },
       {
-        src: "/images/projects/cabanas-portezuelo/06-interior-sala.jpg",
+        src: "/images/projects/cabanas-portezuelo/06-interior-sala-v2.jpg",
         alt: "Render del living de una de las cabañas",
       },
 
       {
-        src: "/images/projects/cabanas-portezuelo/08-interior-dormitorio.jpg",
+        src: "/images/projects/cabanas-portezuelo/08-interior-dormitorio-v2.jpg",
         alt: "Render del dormitorio de una de las cabañas",
       },
       {

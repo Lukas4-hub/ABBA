@@ -23,5 +23,6 @@ export const navLinks = [
   { label: "Servicios", href: "/#servicios" },
   { label: "Proyectos", href: "/#proyectos" },
   { label: "Metodología", href: "/#metodologia" },
+  { label: "Equipo", href: "/#equipo" },
   { label: "Contacto", href: "/#contacto" },
 ];

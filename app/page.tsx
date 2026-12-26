@@ -7,6 +7,7 @@ import Process from "@/components/Process";
 import Projects from "@/components/Projects";
 import Technologies from "@/components/Technologies";
 import Clients from "@/components/Clients";
+import Team from "@/components/Team";
 import CTA from "@/components/CTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -24,6 +25,7 @@ export default function Home() {
         <Projects />
         <Technologies />
         <Clients />
+        <Team />
         <CTA />
         <Contact />
       </main>
