@@ -21,13 +21,18 @@ export default function Team() {
                   height={655}
                   quality={95}
                   sizes="(min-width: 768px) 320px, 100vw"
-                  className="aspect-square w-full max-w-sm rounded-2xl object-cover"
+                  className="aspect-square w-full max-w-sm  object-cover"
                 />
                 <div className="max-w-2xl">
                   <h3 className="font-display text-2xl font-semibold text-graphite-900 md:text-3xl">
                     {member.name}
                   </h3>
                   <p className="mt-2 text-sm font-medium text-copper-500">{member.role}</p>
+                  <ul className="mt-5 flex flex-col gap-2 border-l-2 border-copper-500 pl-4 text-sm text-graphite-700">
+                    {member.education.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
                   <p className="mt-5 text-base leading-relaxed text-graphite-600">
                     {member.description}
                   </p>
