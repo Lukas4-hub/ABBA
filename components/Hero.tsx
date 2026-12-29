@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import Container from "@/components/ui/Container";
@@ -19,7 +18,7 @@ export default function Hero() {
         aria-hidden="true"
       />
 
-      <Container className="relative grid items-center gap-16 lg:grid-cols-[1.05fr_0.95fr]">
+      <Container className="relative grid items-center gap-10 lg:items-start lg:grid-cols-[0.85fr_1.15fr]">
         <div>
           <motion.span
             initial={{ opacity: 0, y: 16 }}
@@ -34,7 +33,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-balance font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
+            className="text-balance font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3rem]"
           >
            Proyecto, dirección y gestión de obra, coordinación BIM y digitalización de activos.
           </motion.h1>
@@ -54,14 +53,12 @@ export default function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="mt-10 flex flex-col gap-4 sm:flex-row"
+            className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap"
           >
             <Button href="/#servicios" variant="primary">
               Conocer nuestros servicios
             </Button>
-            <Button href="/#contacto" variant="ghost">
-              Hablar con un especialista
-            </Button>
+     
           </motion.div>
 
           <motion.div
@@ -85,14 +82,16 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative"
         >
-          <div className="relative aspect-[1/1] w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
-            <Image
-              src="/images/projects/vivienda-la-paloma/cover.png"
-              alt="Modelo BIM de un edificio de usos mixtos, coordinación de arquitectura, estructura e instalaciones"
-              fill
-              priority
-              sizes="(max-width: 1024px) 90vw, 45vw"
-              className="object-cover"
+          <div className="relative aspect-video lg:aspect-[16/9]  m-bottom-20 w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
+            <video
+              src="/images/projects/vivienda-la-paloma/video-la-paloma.mp4"
+              poster="/images/projects/vivienda-la-paloma/cover.png"
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-label="Video de la Vivienda La Paloma, casa de madera sobre pilotes entre pinos"
+              className="h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-petrol-950/70 via-transparent to-transparent" />
           </div>

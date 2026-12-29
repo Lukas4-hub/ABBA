@@ -156,7 +156,7 @@ export const projects: Project[] = [
         alt: "Render exterior de la vivienda entre pinos, con galería de madera sobre pilotes",
       },
       {
-        src: "/images/projects/vivienda-la-paloma/02-interior.png",
+        src: "/images/projects/vivienda-la-paloma/render.png",
         alt: "Render del interior de la vivienda La Paloma",
       },
       {
@@ -427,7 +427,7 @@ export const projects: Project[] = [
   {
     // EDITAR: nombre, ubicación y descripción son provisorios.
     slug: "vivienda-atardecer",
-    name: "Vivienda Atardecer",
+    name: "Casa Paysandu",
     category: "Residencial",
     location: "Paysandu, Uruguay",
     scope: "Diseño de vivienda unifamiliar de una planta",

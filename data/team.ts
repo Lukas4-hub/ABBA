@@ -12,8 +12,10 @@ export const team: TeamMember[] = [
     name: "Alejandro Beltrame",
     role: "Arquitecto · Técnico en Construcción · Máster en BIM Management",
     education: [
+      "Técnico en Construcción · UTU, Paysandú · 2005",
       "Arquitecto · FADU, Udelar · 2017",
       "Máster Internacional en BIM Management · EADIC, Madrid · 2021–2022",
+  
       "Patología y construcción. Metodología de diagnóstico. Terapéutica · Educación Permanente, FADU, Udelar · 2024",
     ],
     description:
